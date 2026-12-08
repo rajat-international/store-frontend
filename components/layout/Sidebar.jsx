@@ -23,13 +23,7 @@ export default function Sidebar() {
   return (
     <aside className="w-20 bg-white sticky top-0 h-screen border-r flex flex-col">
       <div className="py-3 flex justify-center border-b">
-        <Image
-          src="/assets/logo.png"
-          alt="Logo"
-          width={200}
-          height={80}
-          className="w-32"
-        />
+      kIAH
       </div>
 
       <nav className="flex flex-col items-center gap-2 p-2 flex-1 overflow-y-auto">
