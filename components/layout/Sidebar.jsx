@@ -23,7 +23,7 @@ export default function Sidebar() {
   return (
     <aside className="w-20 bg-white sticky top-0 h-screen border-r flex flex-col">
       <div className="py-3 flex justify-center border-b">
-      kIAH
+      Rajat
       </div>
 
       <nav className="flex flex-col items-center gap-2 p-2 flex-1 overflow-y-auto">
