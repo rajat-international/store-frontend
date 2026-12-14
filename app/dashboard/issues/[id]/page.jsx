@@ -163,6 +163,7 @@ export default function IssueDetailsPage() {
       >
         <ArrowLeft size={18} />
         Back to Issue List
+        
       </Link>
 
     </div>
